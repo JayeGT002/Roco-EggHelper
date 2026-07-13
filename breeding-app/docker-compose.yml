@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  breeding-app:
+    build: .
+    container_name: breeding-manager
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - DATABASE_URL=/app/data/breeding.db
+      - SPECIES_JSON_PATH=/app/data/species.json
+    restart: unless-stopped

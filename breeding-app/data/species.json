@@ -1,0 +1,30 @@
+[
+  {
+    "name": "圣代甜甜",
+    "maxHeight": 1.0,
+    "minHeight": 0.7,
+    "maxWeight": 22.75,
+    "minWeight": 16.5
+  },
+  {
+    "name": "香草甜甜",
+    "maxHeight": 0.6,
+    "minHeight": 0.4,
+    "maxWeight": 7.8,
+    "minWeight": 5.15
+  },
+  {
+    "name": "脆筒甜甜",
+    "maxHeight": 0.4,
+    "minHeight": 0.3,
+    "maxWeight": 3.8,
+    "minWeight": 1.8
+  },
+  {
+    "name": "果冻",
+    "maxHeight": 0.36,
+    "minHeight": 0.3,
+    "maxWeight": 5.6,
+    "minWeight": 4.35
+  }
+]
